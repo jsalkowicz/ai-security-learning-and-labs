@@ -15,7 +15,7 @@ The repository will include both:
 | --- | --- | --- |
 | 01 | OpenAI AI Foundations | ✅ Complete |
 | 02 | Anthropic AI Fluency | ✅ Complete |
-| 03 | Anthropic AI Capabilities and Limitations | ⬜ Planned |
+| 03 | Anthropic AI Capabilities and Limitations | ✅ Complete |
 | 04 | Google Generative AI Fundamentals | ⬜ Planned |
 
 ## Current Focus
@@ -26,7 +26,7 @@ I am currently building foundational knowledge in:
 - large language models
 - prompting and context
 - human-AI collaboration
-- model limitations
+- model capabilities and limitations
 - responsible AI use
 - AI application architecture
 - AI security fundamentals
@@ -74,6 +74,21 @@ The course introduced the 4D AI Fluency Framework:
 I documented how these concepts connect to AI security topics including prompt injection, output validation, human oversight, agent autonomy, excessive agency, governance, and least privilege.
 
 ➡️ [View the Anthropic AI Fluency checkpoint](02-anthropic-ai-fluency/README.md)
+
+### Anthropic AI Capabilities and Limitations
+
+I completed Claude Academy's **AI Capabilities and Limitations** course on December 1, 2026.
+
+The course built a practical mental model around four areas that shape generative AI behavior:
+
+- Next Token Prediction
+- Knowledge
+- Working Memory
+- Steerability
+
+I documented how these limitations connect to AI security topics including output validation, grounding, context management, prompt injection, and calibrated trust.
+
+➡️ [View the Anthropic AI Capabilities and Limitations checkpoint](03-anthropic-ai-capabilities-and-limitations/README.md)
 
 ## Direction
 
